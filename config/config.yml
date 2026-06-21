@@ -1,0 +1,42 @@
+# 지역 문화접근성 사각지대 지수 (CABI) 프로젝트 설정
+
+project:
+  name: "지역 문화접근성 사각지대 지수"
+  version: "1.0.0"
+  analysis_year: 2025
+
+# CABI 가중치 (w1:행사밀도, w2:시설활용도, w3:무료공연비율)
+cabi_weights:
+  event_density: 0.4
+  facility_utilization: 0.4
+  free_performance_ratio: 0.2
+
+# 등급 분류 (전국 시군구 CABI 백분위)
+grade_thresholds:
+  good: 75      # 상위 25%
+  caution: 25   # 25~75%
+  blind_spot: 0 # 하위 25%
+
+# 수도권 시도 코드 (행정표준코드 앞 2자리)
+capital_region:
+  sido_codes: ["11", "28", "41"]  # 서울, 인천, 경기
+
+# 데이터 출처 URL (참가신청서·보고서용)
+data_sources:
+  performance_events: "https://www.data.go.kr/data/15013106/standard.do"
+  cultural_facilities: "https://www.culture.go.kr/data/openapi/openapiView.do?id=416"
+  population: "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1B040A3"
+  aging_rate: "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1B040A7"
+  sigungu_boundary: "https://www.data.go.kr/data/15063424/fileData.do"
+
+# API 키 (환경변수 우선: DATA_GO_KR_KEY, CULTURE_API_KEY)
+api:
+  data_go_kr_key: ""
+  culture_api_key: ""
+
+paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  geo: "data/geo"
+  figures: "output/figures"
+  tables: "output/tables"

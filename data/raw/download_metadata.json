@@ -1,0 +1,16 @@
+{
+  "mode": "real",
+  "built_at": "2026-06-21T16:21:50.480481",
+  "analysis_year": 2025,
+  "n_events": 2505,
+  "n_facilities": 3343,
+  "n_population": 275,
+  "sigungu_match_pct": 99.96007984031937,
+  "data_sources": {
+    "performance_events": "https://www.data.go.kr/data/15013106/standard.do",
+    "cultural_facilities": "https://www.culture.go.kr/data/openapi/openapiView.do?id=416",
+    "population": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1B040A3",
+    "aging_rate": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1B040A7",
+    "sigungu_boundary": "https://www.data.go.kr/data/15063424/fileData.do"
+  }
+}

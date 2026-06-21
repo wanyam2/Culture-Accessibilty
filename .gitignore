@@ -1,0 +1,38 @@
+# 데이터 (용량 큰 원본은 제외, 샘플은 포함)
+# 대용량 실데이터만 제외 (샘플·기본 CSV는 포함)
+data/raw/*_full.csv
+data/raw/*_merged.csv
+data/raw/*.xlsx
+data/geo/*.shp
+data/geo/*.dbf
+data/geo/*.shx
+data/geo/*.prj
+data/geo/*.zip
+data/geo/*.geojson
+data/geo/*.json
+
+# API 키
+.env
+config/secrets.yml
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 출력 (재생성 가능)
+output/figures/*.png
+output/figures/*.pdf
+output/tables/*.csv
+!output/figures/.gitkeep
+!output/tables/.gitkeep
